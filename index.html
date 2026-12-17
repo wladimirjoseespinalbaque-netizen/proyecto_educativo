@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bocaditos pocket | Tienda Oficial</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="icono.jpeg">
+</head>
+<body>
+
+    <header class="header-tienda">
+        <div class="logo">
+            <a href="../index.html" style="text-decoration:none; color:#111;">
+                <span style="color:#0056b3; font-weight:900;">B</span>ocaditos<span style="color:#666; font-weight:300;">POCKET</span>
+            </a>
+        </div>
+        <nav>
+            <a href="#categorias">Categorías</a>
+            <button class="btn-search" onclick="abrirBuscador()">BUSCAR</button>
+        </nav>
+    </header>
+
+    <!-- Ventana Flotante del Buscador -->
+    <div id="search-modal" class="search-modal">
+        <div class="search-content">
+            <button class="close-btn" onclick="cerrarBuscador()">✖</button>
+            <h2>¿Qué estás buscando?</h2>
+            <input type="text" id="input-busqueda" placeholder="Ej: bocaditos, pasteles..." onkeyup="filtrarProductos()">
+        </div>
+    </div>
+
+    <section class="hero-store">
+        <h1>Bienvenido a Bocaditos pocket</h1>
+        <p>Descubre los mejor sabores como, dulces, salados, todo a la comodidad de tu hogar al mejor precio.</p>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section id="categorias" class="seccion-categorias">
+        <h2 class="titulo-seccion">Explorar Categorías</h2>
+        <div class="grid-categorias">
+
+            <div class="tarjeta-categoria" onclick="filtrarPorCategoria('dulce')">
+                <div class="icono-cat">🧁</div>
+                <h3>Dulce</h3>
+                <p>bocaditos bulces</p>
+            </div>
+
+            <div class="tarjeta-categoria" onclick="filtrarPorCategoria('salados')">
+                <div class="icono-cat">🥖</div>
+                <h3>Salados</h3>
+                <p>Bocaditos salados</p>
+            </div>
+
+            <div class="tarjeta-categoria" onclick="filtrarPorCategoria('pasteleria')">
+                <div class="icono-cat">🍰</div>
+                <h3>Pasteleria</h3>
+                <p>pasteles de variedad de sabores</p>
+            </div>
+
+            <div class="tarjeta-categoria" onclick="filtrarPorCategoria('Proximamente')">
+                <div class="icono-cat"></div>
+                <h3>proximamente</h3>
+                <p>Proximamente</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="seccion-productos">
+        <h2 class="titulo-seccion"> Productos Destacados</h2>
+
+        <div class="carrusel-wrapper">
+            <button class="flecha-carrusel" onclick="moverCarrusel(-1)">❮</button>
+
+            <div class="carrusel" id="carrusel-productos">
+
+                <div class="tarjeta-producto" data-nombre="Bocadillo de calamares" data-categoria="salados">
+                    <img src="img/Bocadillo de calamaresjpg" alt="Bocadillo de calamares" class="img-producto">
+                    <h3>Bocadillo de calamares</h3>
+                    <p class="precio">$25.00</p>
+                    <a href="checkout.html?producto=Audifonos%20Bluetooth&precio=$25.00" class="btn-comprar-ahora">Comprar Ahora</a>
+                </div>
+
+                <div class="tarjeta-producto" data-nombre="torta" data-categoria="dulce">
+                    <img src="img/torta.jpg" alt="torta" class="img-producto">
+                    <h3>torta</h3>
+                    <p class="precio">$45.00</p>
+                    <a href="checkout.html?producto=Smartwatch%20Pro&precio=$45.00" class="btn-comprar-ahora">Comprar Ahora</a>
+                </div>
+
+				 <div class="tarjeta-producto" data-nombre="" data-categoria="Pepito de ternera">
+                    <img src="img/Pepito de ternera.jpg" alt="Pepito de ternera" class="img-producto">
+                    <h3>Pepito de ternera</h3>
+                    <p class="precio">$45.00</p>
+                    <a href="checkout.html?producto=Smartwatch%20Pro&precio=$45.00" class="btn-comprar-ahora">Comprar Ahora</a>
+                </div>
+
+				 <div class="tarjeta-producto" data-nombre="smartwatch pro reloj" data-categoria="tecnologia">
+                    <img src="img/Bocadillo de jamón ibérico con tomate y aceite.jpg" alt="Bocadillo de jamón ibérico con tomate y aceite" class="img-producto">
+                    <h3>Smartwatch Pro</h3>
+                    <p class="precio">$45.00</p>
+                    <a href="checkout.html?producto=Smartwatch%20Pro&precio=$45.00" class="btn-comprar-ahora">Comprar Ahora</a>
+                </div>
+            </div>
+
+            <button class="flecha-carrusel" onclick="moverCarrusel(1)">❯</button>
+        </div>
+    </section>
+
+    <button type="submit" class="btn-pagar" onclick="window.location.href='info.html'">Info</button>
+
+    <footer class="footer-tienda">
+        <p>© 2026 Bocaditos Pocket - Hecho por Vertex Tech</p>
+    </footer>
+
+    <script src="store.js"></script>
+</body>
+</html>
